@@ -1,0 +1,9 @@
+{
+  "name": "nex-ai",
+  "version": "1.0.0",
+  "description": "NEX AI — a neon pink & black AI assistant with voice, history and a secure backend.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
